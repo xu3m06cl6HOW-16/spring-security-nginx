@@ -1,0 +1,7 @@
+# Nginx logs
+nginx/logs/
+*.log
+
+# Nginx temporary files
+nginx/cache/
+nginx/temp/
